@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --card: #f1f0e5;
+  --ring: #a37764;
+  --input: #baab92;
+  --muted: #e4c7b8;
+  --accent: #e4c7b8;
+  --border: #baab92;
+  --radius: 0.5rem;
+  --chart-1: #a37764;
+  --chart-2: #8a655a;
+  --chart-3: #c39e88;
+  --chart-4: #baab92;
+  --chart-5: #a28777;
+  --popover: #ffffff;
+  --primary: #a37764;
+  --sidebar: #ebd6cb;
+  --font-mono: Menlo, monospace;
+  --font-sans: var(--font-dm-sans), "DM Sans", sans-serif;
+  --secondary: #baab92;
+  --background: #f1f0e5;
+  --font-serif: Georgia, serif;
+  --foreground: #56453f;
+  --destructive: #1f1a17;
+  --shadow-blur: 0px;
+  --shadow-color: hsl(20 18% 51% / 0.4);
+  --sidebar-ring: #a37764;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.11;
+  --sidebar-accent: #c39e88;
+  --sidebar-border: #a28777;
+  --card-foreground: #56453f;
+  --shadow-offset-x: 2px;
+  --shadow-offset-y: 2px;
+  --sidebar-primary: #a37764;
+  --muted-foreground: #8a655a;
+  --accent-foreground: #56453f;
+  --popover-foreground: #56453f;
+  --primary-foreground: #ffffff;
+  --sidebar-foreground: #56453f;
+  --secondary-foreground: #ffffff;
+  --destructive-foreground: #ffffff;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-primary-foreground: #ffffff;
+}
+
+.dark {
+  --card: #3c332e;
+  --ring: #c39e88;
+  --input: #56453f;
+  --muted: #56453f;
+  --accent: #baab92;
+  --border: #56453f;
+  --chart-1: #c39e88;
+  --chart-2: #baab92;
+  --chart-3: #a37764;
+  --chart-4: #8a655a;
+  --chart-5: #a28777;
+  --popover: #3c332e;
+  --primary: #c39e88;
+  --sidebar: #1f1a17;
+  --secondary: #8a655a;
+  --background: #2d2521;
+  --foreground: #f1f0e5;
+  --destructive: #e57373;
+  --shadow-color: hsl(20 18% 30% / 0.5);
+  --sidebar-ring: #c39e88;
+  --sidebar-accent: #baab92;
+  --sidebar-border: #56453f;
+  --card-foreground: #f1f0e5;
+  --sidebar-primary: #c39e88;
+  --muted-foreground: #c5aa9b;
+  --accent-foreground: #2d2521;
+  --popover-foreground: #f1f0e5;
+  --primary-foreground: #2d2521;
+  --sidebar-foreground: #f1f0e5;
+  --secondary-foreground: #f1f0e5;
+  --destructive-foreground: #2d2521;
+  --sidebar-accent-foreground: #1f1a17;
+  --sidebar-primary-foreground: #1f1a17;
+}
+
+@theme inline {
+  --color-card: var(--card);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-popover: var(--popover);
+  --color-primary: var(--primary);
+  --color-sidebar: var(--sidebar);
+  --color-secondary: var(--secondary);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-destructive: var(--destructive);
+  --color-shadow-blur: var(--shadow-blur);
+  --color-shadow-color: var(--shadow-color);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-shadow-spread: var(--shadow-spread);
+  --color-shadow-opacity: var(--shadow-opacity);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-card-foreground: var(--card-foreground);
+  --color-shadow-offset-x: var(--shadow-offset-x);
+  --color-shadow-offset-y: var(--shadow-offset-y);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+  --radius-lg: var(--radius);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
